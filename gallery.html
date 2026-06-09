@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Modern Image Gallery</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#eef2ff,#f8fafc);
+    min-height:100vh;
+    padding:40px 20px;
+}
+
+/* Header */
+
+.header{
+    text-align:center;
+    margin-bottom:50px;
+}
+
+.header h1{
+    font-size:50px;
+    font-weight:700;
+    color:#111827;
+    margin-bottom:10px;
+}
+
+.header p{
+    color:#6b7280;
+    font-size:18px;
+}
+
+/* Gallery Grid */
+
+.gallery{
+    max-width:1300px;
+    margin:auto;
+
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:25px;
+}
+
+/* Gallery Card */
+
+.gallery-item{
+    position:relative;
+    overflow:hidden;
+
+    border-radius:20px;
+
+    background:rgba(255,255,255,0.75);
+
+    backdrop-filter:blur(10px);
+
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+    transition:.4s ease;
+}
+
+.gallery-item:hover{
+    transform:translateY(-10px);
+    box-shadow:0 20px 35px rgba(0,0,0,.18);
+}
+
+/* Image */
+
+.gallery-item img{
+    width:100%;
+    height:320px;
+    object-fit:cover;
+    display:block;
+
+    transition:.6s ease;
+}
+
+.gallery-item:hover img{
+    transform:scale(1.1);
+}
+
+/* Overlay */
+
+.overlay{
+    position:absolute;
+    bottom:0;
+    left:0;
+
+    width:100%;
+    padding:20px;
+
+    color:#fff;
+
+    background:linear-gradient(
+        transparent,
+        rgba(0,0,0,.85)
+    );
+
+    transform:translateY(100%);
+    transition:.4s ease;
+}
+
+.gallery-item:hover .overlay{
+    transform:translateY(0);
+}
+
+.overlay h3{
+    font-size:22px;
+    margin-bottom:5px;
+}
+
+.overlay p{
+    font-size:14px;
+    opacity:.9;
+}
+
+/* Tablet */
+
+@media(max-width:992px){
+
+    .gallery{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .header h1{
+        font-size:42px;
+    }
+}
+
+/* Mobile */
+
+@media(max-width:768px){
+
+    .gallery{
+        grid-template-columns:1fr;
+    }
+
+    .header h1{
+        font-size:34px;
+    }
+
+    .header p{
+        font-size:16px;
+    }
+
+    .gallery-item img{
+        height:260px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+    <!-- Header -->
+
+    <div class="header">
+        <h1>Image Gallery</h1>
+        <p>Explore beautiful places from around the world</p>
+    </div>
+
+    <!-- Gallery -->
+
+    <div class="gallery">
+
+        <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=1000" alt="Nature">
+            <div class="overlay">
+                <h3>Nature</h3>
+                <p>Beautiful green landscape and mountains.</p>
+            </div>
+        </div>
+
+        <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1493246507139-91e8fad9978e?w=1000" alt="Mountain">
+            <div class="overlay">
+                <h3>Mountains</h3>
+                <p>Adventure begins where roads end.</p>
+            </div>
+        </div>
+
+        <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=1000" alt="Beach">
+            <div class="overlay">
+                <h3>Beach</h3>
+                <p>Relax and enjoy the ocean breeze.</p>
+            </div>
+        </div>
+
+        <div class="gallery-item">
+            <img src="gustav-gullstrand-d6kSvT2xZQo-unsplash.jpg" alt="Forest">
+            <div class="overlay">
+                <h3>Forest</h3>
+                <p>Peaceful views surrounded by nature.</p>
+            </div>
+        </div>
+
+        <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1000" alt="Sea">
+            <div class="overlay">
+                <h3>Sea</h3>
+                <p>Crystal clear water and blue horizons.</p>
+            </div>
+        </div>
+
+        <div class="gallery-item">
+            <img src="Sunset--G3rw6Y02D0-unsplash.jpg" alt="Sunset">
+            <div class="overlay">
+                <h3>Sunset</h3>
+                <p>Golden hour with stunning colors.</p>
+            </div>
+        </div>
+
+        <div class="gallery-item">
+            <img src="aarn-giri-3lGi0BXJ1W0-unsplash.jpg" alt="Robin Bird">
+            <div class="overlay">
+                <h3>Robin Bird</h3>
+                <p>A charming robin resting peacefully in nature.</p>
+            </div>
+        </div>
+
+        <div class="gallery-item">
+            <img src="boris-smokrovic-RLLR0oRz16Y-unsplash.jpg" alt="Yellow Warbler">
+            <div class="overlay">
+                <h3>Yellow Warbler</h3>
+                <p>Bright colors bringing life to spring blossoms.</p>
+            </div>
+        </div>
+
+        <div class="gallery-item">
+            <img src="emma-swoboda-DXEhDakyt8E-unsplash (1).jpg" alt="Wild Deer">
+            <div class="overlay">
+                <h3>Wild Deer</h3>
+                <p>Gracefully exploring a meadow beneath snowy peaks.</p>
+            </div>
+        </div>
+        
+        <div class="gallery-item">
+            <img src="robert-lukeman-_RBcxo9AU-U-unsplash.jpg" alt="Green Valley">
+            <div class="overlay">
+                <h3>Green Valley</h3>
+                <p>A breathtaking sunset over rolling hills and cliffs.</p>
+            </div>
+        </div>
+
+        <div class="gallery-item">
+            <img src="cristina-seaborn-Fsdku8J-5hs-unsplash.jpg" alt="Coral reefs">
+            <div class="overlay">
+                <h3>Coral reefs</h3>
+                <p>A vibrant underwater ecosystem teeming with marine life.</p>
+            </div>
+        </div>
+
+        <div class="gallery-item">
+            <img src="alek-newton-FVx8z7BbOL0-unsplash.jpg" alt="Snowy Peaks">
+            <div class="overlay">
+                <h3>Snowy Peaks</h3>
+                <p> majestic mountains covered in fresh snow.</p>
+            </div>
+        </div>
+
+    </div>
+
+</body>
+</html>
